@@ -1,89 +1,41 @@
-<div align="center">
+## Profile
 
-<img src="https://github.com/DRAKZO010.png" width="120" style="border-radius: 50%;" alt="DRAKZO010"/>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=drakzo010"><img src="https://www.gitskins.com/api/section/hero?username=drakzo010&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F139043503%3Fu%3D7a1dbcefbdd91f496cb5a0141b06daab1b18842b%26v%3D4" alt="drakzo010 hero visual" /></a>
+</p>
 
-<br>
+**Mohammed Nabeel U** · Frontend or full-stack engineer
 
-# DRAKZO
+## About
 
-*developer*
+> Building useful things and learning in public.
 
-<br>
+- 👥 **1** followers · **0** following
 
-<img src="https://komarev.com/ghpvc/?username=DRAKZO010&color=0e4429&style=flat-square&label=views&background=0d1117" alt="views" />
+*Small, useful work over vague claims.*
 
-</div>
+## Stack
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) `CMake`
 
-## about
+## Signals
 
-full-stack developer. i build things.
+<table>
+<tr><td align="center"><b>11</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>176</b><br/><sub>contributions</sub></td></tr>
+</table>
 
-| | |
-|---|---|
-| 🔭 | building projects |
-| 🌱 | learning daily |
-| 💻 | code is craft |
+## Projects
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=drakzo010&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F139043503%3Fu%3D7a1dbcefbdd91f496cb5a0141b06daab1b18842b%26v%3D4" alt="drakzo010 projects visual" />
+</p>
 
-## stack
+## Contact
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=drakzo010&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F139043503%3Fu%3D7a1dbcefbdd91f496cb5a0141b06daab1b18842b%26v%3D4" alt="drakzo010 social visual" />
+</p>
 
-`javascript` `dart` `python` `html` `css` `node.js` `react` `git`
+<a href="https://github.com/drakzo010">GitHub</a>
 
-</div>
-
----
-
-## stats
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=DRAKZO010&show_icons=true&hide_border=true" alt="stats" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DRAKZO010&layout=compact&hide_border=true" alt="languages" />
-
-</div>
-
----
-
-## streak
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DRAKZO010&hide_border=true" alt="streak" />
-
-</div>
-
----
-
-## trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=DRAKZO010&no-frame=true&column=7&no-bg=true&theme=flat" alt="trophies" />
-
-</div>
-
----
-
-## activity
-
-<div align="center">
-
-[![activity](https://github-readme-activity-graph.vercel.app/graph?username=DRAKZO010&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## connect
-
-[github](https://github.com/DRAKZO010) · [email](mailto:your.email@example.com) · [linkedin](https://linkedin.com/in/your-profile)
-
----
-
-*keep it simple.*
+<p align="center"><sub>Mohammed Nabeel U · <a href="https://www.gitskins.com/readme-generator?template=community-abhishek-s-a7r4">Abhishek S</a> template by <a href="https://www.gitskins.com/creators/abhi312k5">@abhi312k5</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=drakzo010">GitSkins</a></sub></p>
